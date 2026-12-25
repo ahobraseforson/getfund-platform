@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { Menu, UserRound, X } from "lucide-react";
 import { Logo } from "./logo";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -94,8 +94,13 @@ export function SiteHeader({ nav = DEFAULT_NAV, signedIn = false, pathname = nul
 
           <div className="flex items-center gap-1.5 lg:ml-auto">
             {!signedIn && (
-              <Link href="/signin" className="hidden rounded-full px-3.5 py-2 text-sm whitespace-nowrap text-foreground/85 hover:text-foreground sm:inline-flex">
-                Log in
+              <Link
+                href="/signin"
+                aria-label="Log in"
+                title="Log in"
+                className="hidden size-9 items-center justify-center rounded-full border border-white/15 text-foreground/85 transition-colors hover:border-white/30 hover:bg-white/8 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:inline-flex"
+              >
+                <UserRound className="size-[1.125rem]" aria-hidden="true" />
               </Link>
             )}
             <Link href={primary.href} className={cn(buttonVariants({ variant: "contrast", size: "sm" }), "hidden sm:inline-flex")}>
