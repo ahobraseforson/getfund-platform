@@ -1,0 +1,32 @@
+/** Initial values for the admin opportunity form (strings as the inputs hold them). */
+export type OpportunityFormDefaults = {
+  id?: string;
+  title?: string;
+  type?: string;
+  organization_id?: string | null;
+  organization_name?: string;
+  summary?: string | null;
+  official_url?: string | null;
+  apply_url?: string | null;
+  apply_path?: string;
+  window_status?: string;
+  is_rolling?: boolean;
+  opens_local?: string;
+  deadline_local?: string;
+  deadline_tz?: string | null;
+  amount_min?: string;
+  amount_max?: string;
+  currency?: string | null;
+  amount_kind?: string;
+  amount_note?: string | null;
+  equity_percent?: string;
+  equity_stated?: boolean;
+  fee?: string;
+  format?: string;
+  city?: string | null;
+  country_iso2?: string | null;
+  eligible_country_iso2?: string[];
+  eligible_region_codes?: string[];
+  stages?: string[];
+  sector_slugs?: string[];
+};

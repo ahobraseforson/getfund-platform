@@ -1,0 +1,20 @@
+{
+  "name": "@tvn/db",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Database tests: runs supabase/migrations against an in-process Postgres (PGlite) with a Supabase-like auth shim.",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@types/node": "^20.19.43",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "@tvn/shared": "^0.0.0"
+  }
+}

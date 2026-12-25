@@ -1,0 +1,1436 @@
+[
+ {
+  "title": "TEF Entrepreneurship Programme",
+  "org": [
+   "Tony Elumelu Foundation",
+   "https://www.tonyelumelufoundation.org",
+   "NG"
+  ],
+  "type": "grant",
+  "summary": "A yearly pan-African programme that gives selected early-stage entrepreneurs USD 5,000 in non-refundable seed capital, plus training and mentoring. Applications are made on the TEFConnect platform; the foundation says the window runs each year from 1 January to 1 March.",
+  "official_url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+  "apply_url": "https://tefconnect.com",
+  "apply_path": "account",
+  "window_status": "upcoming",
+  "opens_at": "2027-01-01 00:00",
+  "deadline": "2027-03-01 23:59",
+  "deadline_tz": null,
+  "amount_min": 5000,
+  "amount_max": 5000,
+  "currency": "USD",
+  "amount_kind": "grant",
+  "amount_note": null,
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Applicant must be 18 or older",
+    "Applications from Africans who are 18 years and above.",
+    true
+   ],
+   [
+    "Applicant must be African, live in Africa and plan to build the business in Africa",
+    "Applications from Africans who reside in Africa and plan to establish their business in Africa.",
+    true
+   ],
+   [
+    "A business idea, or a business no older than 5 years",
+    "Applications from applicants who either have a business idea or have a business no older than 5 years.",
+    true
+   ]
+  ],
+  "check": "The page states the 1 Jan \u2013 1 Mar window as a yearly pattern, not 2027 dates. 'Midnight on 1 March' is ambiguous and no time zone is given. Fee and delivery format not stated."
+ },
+ {
+  "title": "Keeling Curve Prize",
+  "org": [
+   "Climate Curve",
+   "https://www.climatecurve.org",
+   "US"
+  ],
+  "type": "prize",
+  "summary": "A global climate prize that gives 10 winners USD 50,000 each for projects already running that can cut greenhouse gas emissions at scale. Entries are in five categories, including Energy, Finance and Transport & Mobility.",
+  "official_url": "https://www.climatecurve.org/kcp",
+  "apply_url": "https://kcp-conduit.org/apply/kcp/",
+  "apply_path": "form",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-01-15 23:59",
+  "deadline_tz": "Etc/GMT+12",
+  "amount_min": 50000,
+  "amount_max": 50000,
+  "currency": "USD",
+  "amount_kind": "prize",
+  "amount_note": "10 winners receive USD 50,000 each.",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [],
+  "sectors": [
+   "climate",
+   "energy"
+  ],
+  "reqs": [
+   [
+    "The project must already be running; ideas are not accepted",
+    "The Keeling Curve Prize is awarded for current programs and projects only.",
+    true
+   ],
+   [
+    "Must show potential for scalable greenhouse gas reductions",
+    "All applications must demonstrate the potential for scalable GHG emissions reductions.",
+    true
+   ],
+   [
+    "Applicant must be somewhere Climate Curve may send funds",
+    "anywhere in the world where Climate Curve is permitted to distribute funds",
+    true
+   ]
+  ],
+  "check": "The portal says the call may close early if it reaches 500 applications. Deadline is stated as 11:59 PM IDLW (UTC-12). Ghana is not named; confirm eligibility."
+ },
+ {
+  "title": "Imagine Cup 2027",
+  "org": [
+   "Microsoft",
+   "https://www.microsoft.com",
+   "US"
+  ],
+  "type": "competition",
+  "summary": "Microsoft's global startup competition. The champion receives USD 250,000 in cash and USD 1M in startup credits, with smaller cash and credit awards for other top teams, including a top student-founded startup.",
+  "official_url": "https://imaginecup.microsoft.com/",
+  "apply_url": "https://2027.imaginecup.com/",
+  "apply_path": "account",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-02-28 23:59",
+  "deadline_tz": null,
+  "amount_min": 25000,
+  "amount_max": 250000,
+  "currency": "USD",
+  "amount_kind": "mixed",
+  "amount_note": "Cash awards plus Microsoft startup credits.",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [],
+  "sectors": [],
+  "reqs": [
+   [
+    "Includes a category for student-founded startups",
+    "Turn an ambitious student-founded venture into a startup with real-world potential.",
+    false
+   ]
+  ],
+  "check": "Only the date is stated (no time or zone). Eligibility rules (student status, age, team, countries) could not be read: the rules page blocked our fetch. Check before publishing."
+ },
+ {
+  "title": "Catalyst Fund pre-seed investment",
+  "org": [
+   "Catalyst Fund",
+   "https://www.thecatalystfund.com",
+   null
+  ],
+  "type": "investor",
+  "summary": "Catalyst Fund invests in pre-seed African startups building climate adaptation and resilience technology, with venture-building support. Founders submit interest through the 'Pitch to Us' form and are contacted if there is a fit.",
+  "official_url": "https://www.thecatalystfund.com/pitch-to-us",
+  "apply_url": "https://www.thecatalystfund.com/apply",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "mixed",
+  "amount_note": "The official pages differ: the homepage says USD 200K; the Pitch to Us page says USD 150k in cash plus up to USD 175k in perks.",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "pre_seed"
+  ],
+  "sectors": [
+   "climate",
+   "agritech",
+   "fintech",
+   "insurtech",
+   "energy"
+  ],
+  "reqs": [
+   [
+    "Building climate adaptation or resilience technology",
+    "Climate adaptation and resilience tech startups",
+    true
+   ],
+   [
+    "Local founders or co-founders and a gender-balanced leadership team",
+    "Local founders or co-founders, gender-balanced leadership teams",
+    true
+   ],
+   [
+    "Product in market with some customers",
+    "Product in market, some customers and working toward product-market fit",
+    true
+   ]
+  ],
+  "check": "Amount differs between official pages. Equity terms not stated (it is a VC fund). The page does not say 'rolling'."
+ },
+ {
+  "title": "Villgro Africa Incubation Program",
+  "org": [
+   "Villgro Africa",
+   "https://villgroafrica.org",
+   "KE"
+  ],
+  "type": "incubator",
+  "summary": "Villgro Africa incubates early-stage healthcare and life-science startups across Africa and can provide seed funding. It reviews incubation applications on a rolling basis.",
+  "official_url": "https://villgroafrica.org/innovators/apply-now/",
+  "apply_url": "https://villgroafrica.org/innovators/apply-now/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": 50000,
+  "currency": "USD",
+  "amount_kind": "mixed",
+  "amount_note": "Grant or equity capital, depending on the funding call.",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [
+   "healthtech"
+  ],
+  "reqs": [
+   [
+    "A minimum viable product is built",
+    "Minimum viable product built",
+    true
+   ],
+   [
+    "Market demand is validated",
+    "Validated market demand",
+    true
+   ],
+   [
+    "The team has a technical co-founder",
+    "One technical co-founder",
+    true
+   ]
+  ],
+  "check": "Ghana eligibility is not stated explicitly. Confirm how to submit (the form link did not show in our fetch)."
+ },
+ {
+  "title": "Google for Startups Cloud Program",
+  "org": [
+   "Google",
+   "https://cloud.google.com/startup",
+   "US"
+  ],
+  "type": "program",
+  "summary": "Google Cloud credits for startups: up to USD 350,000 over two years for funded AI startups, with smaller tiers for earlier teams. Most tiers need verifiable venture funding from pre-seed to Series A.",
+  "official_url": "https://cloud.google.com/startup",
+  "apply_url": "https://cloud.google.com/startup/apply",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 2000,
+  "amount_max": 350000,
+  "currency": "USD",
+  "amount_kind": "credits",
+  "amount_note": "Cloud credits, not cash.",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed",
+   "series_a"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Most tiers need verifiable pre-seed to Series A funding from a known investor",
+    "Most tiers of the Google for Startups Cloud Program require verifiable Pre-Seed to Series A funding, from a known investor.",
+    true
+   ],
+   [
+    "The USD 2k Start tier needs a working MVP and a company founded in the last 2 years",
+    "Start ($2k) tier is designed for startups founded in the past 2 years, with a working MVP, a clear business model, and plans to seek venture funding soon.",
+    false
+   ]
+  ],
+  "check": "Qualifications change annually. Confirm Ghana is a supported country."
+ },
+ {
+  "title": "AWS Activate",
+  "org": [
+   "Amazon Web Services",
+   "https://aws.amazon.com/startups",
+   "US"
+  ],
+  "type": "program",
+  "summary": "AWS credits for startups: up to USD 5,000 for self-funded startups, and up to USD 200,000 for startups backed by an Activate Provider such as an accelerator or VC.",
+  "official_url": "https://aws.amazon.com/startups/credits",
+  "apply_url": "https://aws.amazon.com/startups/join?destination=/credits/apply",
+  "apply_path": "account",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 1000,
+  "amount_max": 200000,
+  "currency": "USD",
+  "amount_kind": "credits",
+  "amount_note": "Cloud credits, not cash.",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed",
+   "series_a"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Pre-Series B, founded in the last 10 years, with an AWS account on a paid plan",
+    "Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan.",
+    true
+   ],
+   [
+    "The higher tier needs an Organization ID from an Activate Provider (accelerator or VC)",
+    null,
+    false
+   ]
+  ],
+  "check": "The page does not say 'rolling'. Confirm Ghana eligibility. The second requirement has no verbatim quote."
+ },
+ {
+  "title": "Microsoft for Startups",
+  "org": [
+   "Microsoft",
+   "https://www.microsoft.com",
+   "US"
+  ],
+  "type": "program",
+  "summary": "Azure credits for early-stage software startups that unlock in stages, up to USD 150,000 in total, starting with up to USD 5,000 after business verification.",
+  "official_url": "https://www.microsoft.com/en-us/startups",
+  "apply_url": null,
+  "apply_path": "account",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 5000,
+  "amount_max": 150000,
+  "currency": "USD",
+  "amount_kind": "credits",
+  "amount_note": "Cloud credits, not cash.",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [
+   "saas"
+  ],
+  "reqs": [
+   [
+    "Aimed at early-stage startups building software products",
+    "designed for early-stage startups building software products",
+    false
+   ]
+  ],
+  "check": "No labelled application link; find it on the page. Confirm Ghana eligibility and any company age limit."
+ },
+ {
+  "title": "Emergent Ventures (incl. Africa & Caribbean tranche)",
+  "org": [
+   "Mercatus Center at George Mason University",
+   "https://www.mercatus.org",
+   "US"
+  ],
+  "type": "grant",
+  "summary": "Emergent Ventures gives fellowships and grants to people anywhere in the world working on highly scalable 'zero to one' ideas. It has a dedicated tranche for Africa and the Caribbean, and does not publish award amounts.",
+  "official_url": "https://www.mercatus.org/emergent-ventures",
+  "apply_url": "https://mercatus.tfaforms.net/5099527",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "grant",
+  "amount_note": "Award sizes not published on the official page",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global",
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Applicant must be at least 13 years old",
+    "Applicants must be at least 13 years old.",
+    true
+   ],
+   [
+    "Application must not be written with AI (proofreading only)",
+    "Emergent Ventures no longer accepts AI-written applications.",
+    true
+   ]
+  ],
+  "check": "Confirm that applications are rolling (the official page gives no deadline) and whether for-profit startup projects are funded; grant amounts are not published."
+ },
+ {
+  "title": "Fund for Innovation in Development (FID) \u2013 year-round call for projects",
+  "org": [
+   "Fund for Innovation in Development (FID)",
+   "https://fundinnovation.dev",
+   "FR"
+  ],
+  "type": "grant",
+  "summary": "FID, hosted by the French development agency AFD, gives grants to organisations testing, evaluating or scaling innovations against poverty and inequality in low- and middle-income countries. Its call is open all year, with funding in stages that match a project's maturity.",
+  "official_url": "https://fundinnovation.dev/en/launch-project",
+  "apply_url": "https://fundinnovation.wiin.io/en/",
+  "apply_path": "account",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": "EUR",
+  "amount_kind": "grant",
+  "amount_note": "Seven grant stages; amounts not stated on the official pages fetched. Preparation grants are being overhauled, next window 2027.",
+  "fee": "no",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global",
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed",
+   "series_a"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Must apply as a legally constituted organisation, not as an individual",
+    "Applications from individuals (natural persons) are not accepted.",
+    true
+   ],
+   [
+    "Project must be in an OECD-DAC low/middle-income country (Ghana qualifies; Burkina Faso, Mali, Niger excluded)",
+    null,
+    true
+   ],
+   [
+    "Any type of organisation may apply, alone or in a consortium",
+    "All types of organizations and collectives may apply, independently or within a consortium.",
+    false
+   ]
+  ],
+  "check": "Confirm that for-profit startups are eligible (pages say 'all types of organisations' but list NGOs, public bodies and universities as examples), and get grant amounts per stage. A Q&A session is scheduled for 20 January 2027."
+ },
+ {
+  "title": "Open Technology Fund \u2013 Internet Freedom Fund",
+  "org": [
+   "Open Technology Fund",
+   "https://www.opentech.fund",
+   "US"
+  ],
+  "type": "grant",
+  "summary": "The Internet Freedom Fund backs technology and projects that advance internet freedom, with awards from USD 10,000 to USD 900,000 for up to 24 months. Individuals and both for-profit and nonprofit organisations can submit a concept note at any time.",
+  "official_url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "apply_url": "https://apply.opentech.fund/internet-freedom-fund-concept-note/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 10000,
+  "amount_max": 900000,
+  "currency": "USD",
+  "amount_kind": "grant",
+  "amount_note": "Ideal requests USD 50,000\u2013200,000 for 6\u201312 months",
+  "fee": "unknown",
+  "format": "remote",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed",
+   "series_a"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Open to individuals 18+ or for-profit/nonprofit organisations",
+    "Individuals ages 18+ or organizations (for-profit or nonprofit)",
+    true
+   ],
+   [
+    "Work must advance internet freedom (e.g. censorship circumvention, privacy, digital security)",
+    null,
+    true
+   ],
+   [
+    "Not available in US-sanctioned (OFAC) countries; Ghana is not one",
+    null,
+    true
+   ],
+   [
+    "Two-stage process: concept note, then full proposal",
+    null,
+    false
+   ]
+  ],
+  "check": "OTF is funded by the US government; confirm the fund is currently making new awards given 2025\u201326 US funding changes. Confirm the project fits OTF's internet-freedom focus."
+ },
+ {
+  "title": "MASLOC Small / Project Loans",
+  "org": [
+   "Microfinance and Small Loans Centre (MASLOC)",
+   "https://masloc.gov.gh",
+   "GH"
+  ],
+  "type": "loan",
+  "summary": "MASLOC is a Ghana government agency that lends to individuals, companies and groups running or starting viable businesses. Its products include group microcredit, small/project loans, and vehicle and equipment hire purchase, applied for through its regional offices.",
+  "official_url": "https://masloc.gov.gh/services.html",
+  "apply_url": null,
+  "apply_path": "offline",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": "GHS",
+  "amount_kind": "loan",
+  "amount_note": "Loan amounts and interest rates not published; contact a MASLOC regional office",
+  "fee": "unknown",
+  "format": "in_person",
+  "countries": [
+   "GH"
+  ],
+  "regions": [
+   "west_africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Applicant may be an individual, company or group/cooperative aged 18\u201365",
+    "individuals, corporate entities, or groups, associations or cooperatives",
+    true
+   ],
+   [
+    "Must have an ongoing venture or a viable start-up able to create jobs; existing businesses favoured",
+    null,
+    true
+   ],
+   [
+    "Group microcredit requires a group of 5\u201325 members",
+    "only applicants that have organized themselves into groups, associations or cooperatives are eligible.",
+    false
+   ],
+   [
+    "Full criteria are held at regional offices",
+    "The full range of eligibility criteria is available at any of our regional offices.",
+    false
+   ]
+  ],
+  "check": "Call or visit MASLOC (29 Third Circular Road, Cantonments, Accra; +233 302 782527) to confirm loans are being disbursed now, plus amounts, interest rate, collateral and whether an online application exists."
+ },
+ {
+  "title": "Root Capital Agricultural Business Loans",
+  "org": [
+   "Root Capital",
+   "https://rootcapital.org",
+   "US"
+  ],
+  "type": "loan",
+  "summary": "Root Capital lends to agricultural businesses and producer organisations in its lending countries, which include Ghana, and pairs loans with advisory services. Businesses fill in an online inquiry form to check eligibility, and decisions generally take 4 to 8 weeks after a complete application.",
+  "official_url": "https://rootcapital.org/how-to-apply-for-a-loan/",
+  "apply_url": "https://rootcapital.org/for-clients/apply-for-services/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": "USD",
+  "amount_kind": "loan",
+  "amount_note": "Form offers request bands from up to USD 50,000 to above USD 2 million; no formal min/max stated",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "africa",
+   "west_africa"
+  ],
+  "stages": [
+   "seed",
+   "series_a",
+   "series_b_plus"
+  ],
+  "sectors": [
+   "agritech"
+  ],
+  "reqs": [
+   [
+    "Agricultural business, cooperative or grower organisation legally established in a Root Capital lending country (Ghana is listed)",
+    null,
+    true
+   ],
+   [
+    "Minimum annual revenue of USD 100,000",
+    null,
+    true
+   ],
+   [
+    "Operating history: how-to page says at least 1 year, application form says at least 3 years",
+    null,
+    true
+   ],
+   [
+    "Strong relationships with established buyers, plus 3 years of financial statements",
+    null,
+    true
+   ]
+  ],
+  "check": "The two official pages disagree on minimum operating history (1 year vs 3 years); confirm with Root Capital. Confirm current loan sizes and terms for Ghana."
+ },
+ {
+  "title": "Ghana EXIM Bank (GEXIM) SME Banking Facilities",
+  "org": [
+   "Ghana Export-Import Bank (GEXIM)",
+   "https://ghanaeximbank.com",
+   "GH"
+  ],
+  "type": "loan",
+  "summary": "Ghana EXIM Bank's SME Banking Department offers financing to help Ghanaian SMEs grow, with a focus on export-led growth, plus guarantees for SMEs that lack collateral. SMEs can request a loan, credit or guarantee through an online facility form.",
+  "official_url": "https://ghanaeximbank.com/products/",
+  "apply_url": "https://ghanaeximbank.com/apply-for-facility/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": "GHS",
+  "amount_kind": "loan",
+  "amount_note": "Amounts and rates not published on the products page; see SME brochure (ghanaeximbank.com/wp-content/uploads/2024/09/SME-Brochure.pdf)",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [
+   "GH"
+  ],
+  "regions": [
+   "west_africa"
+  ],
+  "stages": [
+   "seed",
+   "series_a",
+   "series_b_plus"
+  ],
+  "sectors": [
+   "agritech",
+   "manufacturing"
+  ],
+  "reqs": [
+   [
+    "Must be a Ghanaian small or medium-sized enterprise",
+    "Products offered by the SME Banking Department are tailored to support the growth and expansion of Small and Medium-sized Enterprises (SMEs).",
+    true
+   ],
+   [
+    "Focus on export-led growth and the export value chain",
+    "These products aim to promote export-led growth and the overall development of SMEs in Ghana.",
+    false
+   ],
+   [
+    "Guarantees cover SMEs in agriculture, export, services, manufacturing and construction that lack collateral",
+    null,
+    false
+   ]
+  ],
+  "check": "Read the SME brochure or call GEXIM (0302-234668) for loan sizes, rates, collateral and whether non-exporting startups qualify."
+ },
+ {
+  "title": "Y Combinator \u2013 Spring 2027 Batch",
+  "org": [
+   "Y Combinator",
+   "https://www.ycombinator.com",
+   "US"
+  ],
+  "type": "accelerator",
+  "summary": "Y Combinator runs a three-month, in-person startup batch in San Francisco, and the Spring 2027 batch is open to startups anywhere in the world. Accepted companies get YC's standard investment of USD 500,000 plus help with visas and incorporation.",
+  "official_url": "https://www.ycombinator.com/apply",
+  "apply_url": "https://www.ycombinator.com/apply",
+  "apply_path": "account",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-02-22 20:00",
+  "deadline_tz": "America/Los_Angeles",
+  "amount_min": 500000,
+  "amount_max": 500000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "USD 125,000 for a fixed 7% (post-money SAFE) + USD 375,000 on an uncapped MFN SAFE",
+  "fee": "no",
+  "format": "in_person",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Open to startups from any country",
+    "any startup, anywhere in the world",
+    false
+   ],
+   [
+    "Non-US companies must set up a parent company in the US, Canada, Singapore or Cayman Islands if accepted",
+    null,
+    true
+   ],
+   [
+    "Must attend the batch in person in San Francisco (March\u2013June 2027)",
+    null,
+    true
+   ]
+  ],
+  "check": "Deadline is the on-time deadline (8pm PT, 22 Feb 2027); later applications are considered without guaranteed timing. Stages are inferred, not stated; the no-fee status is because no fee is mentioned, not an explicit statement."
+ },
+ {
+  "title": "Antler Nigeria Residency (Lagos) \u2013 March 2027 cohort",
+  "org": [
+   "Antler",
+   "https://www.antler.co",
+   null
+  ],
+  "type": "accelerator",
+  "summary": "Antler runs an eight-week in-person founder residency in Lagos for people from across Africa, with the next cohort starting on 1 March 2027. Selected teams can get up to USD 250,000 in pre-seed funding: USD 100,000 for 10% equity up front, plus USD 150,000 committed to their next VC-led round.",
+  "official_url": "https://africa.antler.co/nigeria",
+  "apply_url": "https://www.antler.co/pitch",
+  "apply_path": "form",
+  "window_status": "upcoming",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 100000,
+  "amount_max": 250000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "USD 100,000 for 10% equity + USD 150,000 pre-committed to the next VC-led round; USD 850k+ in tech credits",
+  "fee": "unknown",
+  "format": "in_person",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Must relocate to Lagos for the full 8 weeks",
+    "open to founders across Africa who are ready to relocate to Lagos and build here",
+    true
+   ],
+   [
+    "Individuals or teams can apply",
+    null,
+    false
+   ]
+  ],
+  "check": "The page gives a 1 March 2027 start date but no closing date or open/rolling status, so check that applications for this cohort are still being taken. Antler's HQ country (SG) is not stated on the fetched page; it is general knowledge."
+ },
+ {
+  "title": "Accelerate Africa Accelerator \u2013 2027 cohorts",
+  "org": [
+   "Accelerate Africa (part of Itana)",
+   "https://acceler8.africa",
+   null
+  ],
+  "type": "accelerator",
+  "summary": "Accelerate Africa runs a roughly 12-week accelerator for very early-stage founders building for Africa, with an in-person welcome week, a virtual programme and a Demo Day. The 2027 cohorts run from 7 March to 29 May and from 5 September to 21 November.",
+  "official_url": "https://acceler8.africa/",
+  "apply_url": "https://acceler8.africa/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "unknown",
+  "amount_note": null,
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Building for Africa with global ambitions",
+    "Building for Africa with global ambitions",
+    false
+   ],
+   [
+    "Applications close 8 weeks after each cohort campaign opens",
+    null,
+    true
+   ]
+  ],
+  "check": "The page lists rolling applications but also an 8-week campaign per cohort, with no exact deadline for the March 2027 cohort. Investment, equity and fees are not stated. The org country is unknown."
+ },
+ {
+  "title": "Madica Pre-Seed Investment Program",
+  "org": [
+   "Madica",
+   "https://www.madica.vc",
+   null
+  ],
+  "type": "accelerator",
+  "summary": "Madica is an 18-month investment and support programme for pre-seed startups made in Africa, with tailored mentorship and coaching instead of a fixed cohort. Each company can receive up to USD 200,000.",
+  "official_url": "https://www.madica.vc/",
+  "apply_url": "https://www.madica.vc/apply",
+  "apply_path": "form",
+  "window_status": "unknown",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": 200000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "Up to USD 200,000; instrument and terms not stated on page",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Venture must be made in Africa",
+    "seek ventures that are made in Africa",
+    true
+   ],
+   [
+    "Should have an MVP, ideally paying customers, and little or no institutional funding",
+    null,
+    false
+   ],
+   [
+    "Founders should be local and full-time",
+    null,
+    false
+   ]
+  ],
+  "check": "The apply form is live, but the page does not say whether intake is open or rolling, and the investment instrument isn't confirmed. Ghana is not named, so confirm eligibility with hello@madica.vc. The 'equity_investment' kind is inferred."
+ },
+ {
+  "title": "Hult Prize 2026\u201327 Competition",
+  "org": [
+   "Hult Prize Foundation",
+   "https://www.hultprize.org",
+   null
+  ],
+  "type": "competition",
+  "summary": "The Hult Prize is a global startup competition for university student teams pitching for-profit businesses that support the UN Sustainable Development Goals. One finalist wins USD 1 million in seed funding, and the Foundation typically takes about 10% equity.",
+  "official_url": "https://www.hultprize.org/how-it-works",
+  "apply_url": "https://www.hultprize.org/register",
+  "apply_path": "form",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 1000000,
+  "amount_max": 1000000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "USD 1M seed funding to the winner; Foundation typically takes ~10% equity",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Teams of 2\u20134 students enrolled in a degree-granting programme",
+    null,
+    true
+   ],
+   [
+    "All members at least 18 by 28 February 2027",
+    "by February 28th, 2027",
+    true
+   ],
+   [
+    "Business must be for-profit and support at least one UN SDG",
+    null,
+    true
+   ],
+   [
+    "Apply via a campus competition if your university hosts one, otherwise via the Open Application",
+    null,
+    false
+   ]
+  ],
+  "check": "The official register page shows the form but no deadline; a Hult FAQ (Notion) reportedly says 28 Feb 2027 11:59 PM GMT, but it couldn't be loaded. Confirm the deadline and that registration is open. The format is inferred from the multi-round structure."
+ },
+ {
+  "title": "Africa AiPreneur Prize 2027",
+  "org": [
+   "Cassava Technologies & AI Skills and Compute Africa (AISCA)",
+   "https://aiscafrica.org",
+   null
+  ],
+  "type": "prize",
+  "summary": "The Africa AiPreneur Prize rewards African AI startups, with a USD 900,000 pool of cash, compute and Cassava tokens shared among ten finalists. The winner gets USD 200,000 in cash plus USD 100,000 in compute, and finalists pitch in Kigali in March 2027.",
+  "official_url": "https://form.jotform.com/263364313886060",
+  "apply_url": "https://form.jotform.com/263364313886060",
+  "apply_path": "form",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-01-22 23:59",
+  "deadline_tz": "Africa/Kigali",
+  "amount_min": null,
+  "amount_max": 300000,
+  "currency": "USD",
+  "amount_kind": "mixed",
+  "amount_note": "Winner: USD 200,000 cash + USD 100,000 compute; total pool USD 900,000 incl. tokens",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Company must be legally registered in an African country",
+    "The AiPreneur Prize is open only to companies legally registered in an African country.",
+    true
+   ],
+   [
+    "AI must be central to the product",
+    null,
+    true
+   ],
+   [
+    "Must have live traction",
+    null,
+    true
+   ]
+  ],
+  "check": "The only official source that loaded was the organiser's application form (Jotform); aiscafrica.org did not render. The page gives the deadline as 'Kigali time (GMT+2)', mapped to Africa/Kigali. Stages are inferred from the traction requirement."
+ },
+ {
+  "title": "AfricaTech Prize 2027 (VivaTech \u00d7 RFI \u00d7 France 24)",
+  "org": [
+   "VivaTech with RFI and France 24",
+   "https://vivatech.com",
+   "FR"
+  ],
+  "type": "prize",
+  "summary": "The AfricaTech Prize picks African startups to pitch on stage at VivaTech in Paris in June 2027, with the winner announced on 18 June 2027. The draw is international visibility; no cash prize is stated.",
+  "official_url": "https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation",
+  "apply_url": "https://contesthub.vivatech.com/t/n9wnj53t",
+  "apply_path": "form",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-02-10 23:59",
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "in_kind",
+  "amount_note": "Visibility and a pitch slot at VivaTech Paris; no cash prize stated",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "seed",
+   "series_a"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Founded in 2017 or later and headquartered in an African country",
+    "headquartered in an African country",
+    true
+   ],
+   [
+    "Fewer than 100 employees",
+    "fewer than 100 employees",
+    true
+   ],
+   [
+    "Raised more than USD 100,000",
+    "raised more than $100,000 (US dollars)",
+    true
+   ],
+   [
+    "Markets, or plans to market, in at least one African market",
+    null,
+    true
+   ]
+  ],
+  "check": "The source is co-organiser France 24's announcement; the VivaTech site couldn't be fetched. The deadline has no time of day or time zone (stored as a date only). Travel support for finalists appears only in aggregators, so it was left out. Stages are inferred from the over-USD-100k raised rule. The page gives the date only; the time shown is end of day."
+ },
+ {
+  "title": "Echoing Green Fellowship (via Talent Platform, first intake)",
+  "org": [
+   "Echoing Green",
+   "https://echoinggreen.org",
+   "US"
+  ],
+  "type": "fellowship",
+  "summary": "Echoing Green backs early-stage social entrepreneurs worldwide; entry to its Fellowship now starts by requesting to join its free Talent Platform, from which members are later invited to apply. The Fellowship includes a stipend of USD 100,000 over 18 months (recoverable grants for for-profits).",
+  "official_url": "https://echoinggreen.org/fellowship/talent-platform/",
+  "apply_url": "https://eg1.my.site.com/forms/submit?formId=701Jw00001E16PNIAZ",
+  "apply_path": "form",
+  "window_status": "open",
+  "opens_at": null,
+  "deadline": "2027-03-31 23:59",
+  "deadline_tz": null,
+  "amount_min": 100000,
+  "amount_max": 100000,
+  "currency": "USD",
+  "amount_kind": "grant",
+  "amount_note": "Stipend over 18 months for Fellows only; joining the Talent Platform itself gives no money. For-profits receive recoverable grants.",
+  "fee": "no",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Open to social entrepreneurs of any nationality, in any country",
+    "We welcome social entrepreneurs of any nationality, working in any country.",
+    true
+   ],
+   [
+    "Work must already be started, though it can be unproven and unfunded",
+    "We back unproven, unfunded, and unfinished work, but not unstarted work.",
+    true
+   ],
+   [
+    "Must request to join the Talent Platform by 31 March 2027 for the first intake",
+    "Request to join the Talent Platform by March 31, 2027 to be included in this first submission period.",
+    true
+   ]
+  ],
+  "check": "Joining the Talent Platform is not a Fellowship application; 23:59 is assumed because the page gives no time or timezone for the 31 March 2027 cutoff. The USD 100,000 figure is from https://echoinggreen.org/fellowship/, not the Talent Platform page."
+ },
+ {
+  "title": "Westerwelle Young Founders Programme",
+  "org": [
+   "Westerwelle Foundation",
+   "https://westerwelle-foundation.com",
+   "DE"
+  ],
+  "type": "fellowship",
+  "summary": "A six-month fellowship for 50 young founders from emerging markets, including Africa, combining remote mentoring, peer learning and investor introductions with a 5-day conference in Berlin. The Berlin conference is fully funded for the top 10 participants.",
+  "official_url": "https://westerwelle-foundation.com/programmes/young-founders-program/",
+  "apply_url": null,
+  "apply_path": "unknown",
+  "window_status": "upcoming",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "in_kind",
+  "amount_note": "Berlin conference fully funded for top 10 participants only.",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "global"
+  ],
+  "stages": [],
+  "sectors": [],
+  "reqs": [
+   [
+    "Young founder from an emerging market",
+    "50 young founders from emerging markets",
+    true
+   ]
+  ],
+  "check": "The page only says 'Applications will be open in January' with no year or dates; confirm the 2027 call, age limit and apply link. Africa eligibility comes from the foundation's programmes page, which lists 'Latin America, Africa, and Asia'."
+ },
+ {
+  "title": "Halcyon Open Application (accelerator/fellowship programmes)",
+  "org": [
+   "Halcyon",
+   "https://halcyonaccelerator.org",
+   "US"
+  ],
+  "type": "program",
+  "summary": "Halcyon runs hybrid fellowship-style accelerators for early-stage impact founders, with stipends and in-person residencies, and accepts a year-round eligibility form that feeds its programme windows. Its Africa agriculture and food security programme includes a residency in Accra.",
+  "official_url": "https://halcyonaccelerator.org/applicants/",
+  "apply_url": "https://halcyon.acceleratorapp.co/apply/program/halcyon-open-application",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "unknown",
+  "amount_note": "Stipends paid at several points; amount not stated on the applicants page.",
+  "fee": "unknown",
+  "format": "hybrid",
+  "countries": [],
+  "regions": [
+   "global",
+   "africa"
+  ],
+  "stages": [
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Eligibility by location varies per programme",
+    "Many of Halcyon's programs are open to global candidates and/or are based in specific regions outside the United States.",
+    false
+   ]
+  ],
+  "check": "Aggregators say the Africa Innovation in Agriculture and Food Security 2027 cohort closed on 23 Oct 2026, so this is only the rolling eligibility form for future windows. Confirm which programmes are currently taking applications, the stipend amounts, and that the open-application form works."
+ },
+ {
+  "title": "Ventures Platform \u2013 pitch for investment",
+  "org": [
+   "Ventures Platform",
+   "https://www.venturesplatform.com",
+   "NG"
+  ],
+  "type": "investor",
+  "summary": "Ventures Platform is a pan-African venture fund that takes startup applications through an online form on its website. It invests in companies tackling non-consumption and infrastructure gaps in Africa.",
+  "official_url": "https://www.venturesplatform.com",
+  "apply_url": "https://it1j673lesy.typeform.com/to/piDzHmqS",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "equity_investment",
+  "amount_note": null,
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [],
+  "sectors": [],
+  "reqs": [
+   [
+    "Company solving non-consumption or infrastructure gaps in Africa",
+    "We invest in companies that solve for non-consumption, plug infrastructural gaps and democratise prosperity in Africa",
+    false
+   ]
+  ],
+  "check": "Stage and cheque size are not stated on the homepage; confirm them and that the Typeform is still active."
+ },
+ {
+  "title": "TLcom Capital \u2013 pitch us",
+  "org": [
+   "TLcom Capital",
+   "https://tlcomcapital.com",
+   null
+  ],
+  "type": "investor",
+  "summary": "TLcom Capital is an Africa-focused venture capital firm that takes inbound pitches through a form on its website. It invests from seed through growth stage.",
+  "official_url": "https://tlcomcapital.com",
+  "apply_url": "https://eu-dealflow.edda.co/form/form-widget/embed/GYSJwusysUSDIQCbQE1y/t_lcom",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "equity_investment",
+  "amount_note": null,
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "seed",
+   "series_a",
+   "series_b_plus"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "African startup, seed to growth stage",
+    "From early conviction at seed to potential at growth",
+    false
+   ]
+  ],
+  "check": "Ticket size is not on the homepage; confirm the pitch form works. Org country is left null because it wasn't checked."
+ },
+ {
+  "title": "Launch Africa Ventures \u2013 pitch",
+  "org": [
+   "Launch Africa Ventures",
+   "https://launchafrica.vc",
+   null
+  ],
+  "type": "investor",
+  "summary": "Launch Africa is a pan-African VC fund investing at seed and pre-Series A, and it takes pitches through a form on its website. It has invested in startups across 22 African countries.",
+  "official_url": "https://launchafrica.vc",
+  "apply_url": "https://v7ssvh9rrnd.typeform.com/to/pjBZX4SM",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": null,
+  "currency": null,
+  "amount_kind": "equity_investment",
+  "amount_note": null,
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Seed or pre-Series A stage",
+    "solving the significant funding gap in the Seed and pre-Series A investment landscape",
+    false
+   ]
+  ],
+  "check": "Ticket size is not stated; check the pitch form's own criteria and that the fund is still deploying."
+ },
+ {
+  "title": "Microtraction \u2013 pre-seed funding application",
+  "org": [
+   "Microtraction",
+   "https://www.microtraction.com",
+   null
+  ],
+  "type": "investor",
+  "summary": "Microtraction gives pre-seed funding of USD 100,000 to African tech startups with technical founders at the earliest stage. Founders apply through an online form.",
+  "official_url": "https://www.microtraction.com",
+  "apply_url": "https://microtraction.typeform.com/to/XxhWNJ",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": 100000,
+  "amount_max": 100000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "Investment terms not stated on the page.",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "idea",
+   "pre_seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "African tech startup",
+    "Pre-seed funding for African technology entrepreneurs",
+    true
+   ],
+   [
+    "Technical founders at the earliest stage",
+    "with technical founders at the earliest stage of their venture.",
+    true
+   ]
+  ],
+  "check": "Equity terms are not stated; confirm the Typeform is live and whether applications are rolling or batched."
+ },
+ {
+  "title": "Ingressive Capital \u2013 apply for investment",
+  "org": [
+   "Ingressive Capital",
+   "https://ingressivecapital.com",
+   null
+  ],
+  "type": "investor",
+  "summary": "Ingressive Capital invests up to USD 500,000 in pre-seed and seed African tech startups, targeting about 10% ownership. It focuses on Sub-Saharan and North Africa and lists Ghana among its markets.",
+  "official_url": "https://ingressivecapital.com",
+  "apply_url": "https://ingressivecapital.com/application/",
+  "apply_path": "form",
+  "window_status": "rolling",
+  "opens_at": null,
+  "deadline": null,
+  "deadline_tz": null,
+  "amount_min": null,
+  "amount_max": 500000,
+  "currency": "USD",
+  "amount_kind": "equity_investment",
+  "amount_note": "Targets 10% ownership.",
+  "fee": "unknown",
+  "format": "unknown",
+  "countries": [],
+  "regions": [
+   "africa"
+  ],
+  "stages": [
+   "pre_seed",
+   "seed"
+  ],
+  "sectors": [],
+  "reqs": [
+   [
+    "Pre-seed or seed African tech startup",
+    "We target 10% ownership & invest up to $500k in pre-seed and seed-stage African tech.",
+    true
+   ],
+   [
+    "Launched, with early traction",
+    "You have launched your startup, and have initial traction in core metrics",
+    true
+   ],
+   [
+    "At least one technical founder",
+    "At least one founder is technical",
+    true
+   ],
+   [
+    "Founders have known each other at least 6 months",
+    "Founders have known each other for 6 months or more",
+    false
+   ]
+  ],
+  "check": "The application page lists criteria, but no form fields were visible when fetched; confirm the form loads and accepts submissions, and that the fund is still deploying."
+ }
+]

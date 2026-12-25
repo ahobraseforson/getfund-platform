@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env
+.env*.local
+.DS_Store
+*.tsbuildinfo
+.vercel
+.turbo
+supabase/.temp/
+
+# Reference-site screenshots: private research, never shipped or committed
+docs/reference-screens/
